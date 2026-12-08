@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://ceyv5ceqqcoea"]
+
+[ext_resource type="Script" uid="uid://cwa78afojlkw7" path="res://world/map_editor.gd" id="1_8510c"]
+[ext_resource type="PackedScene" uid="uid://b40qyd0nhidf5" path="res://world/chunks/chunk_-1_-1.tscn" id="2_akkac"]
+[ext_resource type="PackedScene" uid="uid://bswg4tn25cvlj" path="res://world/chunks/chunk_-1_0.tscn" id="3_inl7o"]
+[ext_resource type="PackedScene" uid="uid://da0ujpelbsbyi" path="res://world/chunks/chunk_-1_1.tscn" id="4_y730g"]
+[ext_resource type="PackedScene" uid="uid://bvi36bxyyhlly" path="res://world/chunks/chunk_0_-1.tscn" id="5_ck6f0"]
+[ext_resource type="PackedScene" uid="uid://7pyyvalrphwa" path="res://world/chunks/chunk_0_0.tscn" id="6_rfix5"]
+[ext_resource type="PackedScene" uid="uid://clww04gy7g6s" path="res://world/chunks/chunk_0_1.tscn" id="7_cchqr"]
+[ext_resource type="PackedScene" uid="uid://c5h8kvmbxds5e" path="res://world/chunks/chunk_1_-1.tscn" id="8_uiroi"]
+[ext_resource type="PackedScene" uid="uid://br7ywxj8hj0lj" path="res://world/chunks/chunk_1_0.tscn" id="9_w0mwb"]
+[ext_resource type="PackedScene" uid="uid://77w1ram3b2wh" path="res://world/chunks/chunk_1_1.tscn" id="10_2v33e"]
+
+[node name="MapEditor" type="Node2D" unique_id=942595672]
+script = ExtResource("1_8510c")
+
+[node name="Chunks" type="Node2D" parent="." unique_id=2051046006]
+
+[node name="Chunk" parent="Chunks" unique_id=175487880 instance=ExtResource("2_akkac")]
+position = Vector2(-384, -224)
+
+[node name="@Node2D@34015" parent="Chunks" unique_id=1946986470 instance=ExtResource("3_inl7o")]
+position = Vector2(-384, 0)
+
+[node name="@Node2D@34017" parent="Chunks" unique_id=817022155 instance=ExtResource("4_y730g")]
+position = Vector2(-384, 224)
+
+[node name="@Node2D@34019" parent="Chunks" unique_id=331534109 instance=ExtResource("5_ck6f0")]
+position = Vector2(0, -224)
+
+[node name="@Node2D@34021" parent="Chunks" unique_id=460039115 instance=ExtResource("6_rfix5")]
+y_sort_enabled = true
+
+[node name="@Node2D@34023" parent="Chunks" unique_id=332175951 instance=ExtResource("7_cchqr")]
+position = Vector2(0, 224)
+
+[node name="@Node2D@34025" parent="Chunks" unique_id=1232698150 instance=ExtResource("8_uiroi")]
+position = Vector2(384, -224)
+
+[node name="@Node2D@34027" parent="Chunks" unique_id=1422453418 instance=ExtResource("9_w0mwb")]
+position = Vector2(384, 0)
+
+[node name="@Node2D@34029" parent="Chunks" unique_id=1156148066 instance=ExtResource("10_2v33e")]
+position = Vector2(384, 224)
+
+[node name="Labels" type="Node2D" parent="." unique_id=170619844]
+visible = false
+z_index = 1
+
+[node name="@Label@34014" type="Label" parent="Labels" unique_id=1215013795]
+offset_left = -192.0
+offset_top = -112.0
+offset_right = -192.0
+offset_bottom = -112.0
+text = "(-1, -1)"
+
+[node name="@Label@34016" type="Label" parent="Labels" unique_id=1561617911]
+offset_left = -192.0
+offset_top = 112.0
+offset_right = -192.0
+offset_bottom = 112.0
+text = "(-1, 0)"
+
+[node name="@Label@34018" type="Label" parent="Labels" unique_id=614145041]
+offset_left = -192.0
+offset_top = 336.0
+offset_right = -192.0
+offset_bottom = 336.0
+text = "(-1, 1)"
+
+[node name="@Label@34020" type="Label" parent="Labels" unique_id=1667346235]
+offset_left = 192.0
+offset_top = -112.0
+offset_right = 192.0
+offset_bottom = -112.0
+text = "(0, -1)"
+
+[node name="@Label@34022" type="Label" parent="Labels" unique_id=1701042132]
+offset_left = 192.0
+offset_top = 112.0
+offset_right = 192.0
+offset_bottom = 112.0
+text = "(0, 0)"
+
+[node name="@Label@34024" type="Label" parent="Labels" unique_id=846967837]
+offset_left = 192.0
+offset_top = 336.0
+offset_right = 192.0
+offset_bottom = 336.0
+text = "(0, 1)"
+
+[node name="@Label@34026" type="Label" parent="Labels" unique_id=1836641734]
+offset_left = 576.0
+offset_top = -112.0
+offset_right = 576.0
+offset_bottom = -112.0
+text = "(1, -1)"
+
+[node name="@Label@34028" type="Label" parent="Labels" unique_id=608213341]
+offset_left = 576.0
+offset_top = 112.0
+offset_right = 576.0
+offset_bottom = 112.0
+text = "(1, 0)"
+
+[node name="@Label@34030" type="Label" parent="Labels" unique_id=555190677]
+offset_left = 576.0
+offset_top = 336.0
+offset_right = 576.0
+offset_bottom = 336.0
+text = "(1, 1)"

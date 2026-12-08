@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://1wjsbolvhgkb"]
+
+[ext_resource type="Script" uid="uid://d3p10idq5ybb8" path="res://world/world.gd" id="1_pkg7o"]
+[ext_resource type="PackedScene" uid="uid://dmkmg228l0tvk" path="res://character/player/player.tscn" id="2_gbfbk"]
+[ext_resource type="PackedScene" uid="uid://oykvl3nckpaf" path="res://HUD/heart_bar.tscn" id="3_ioo17"]
+[ext_resource type="PackedScene" uid="uid://ciqngl0l2rats" path="res://HUD/coin_counter.tscn" id="4_wse8f"]
+[ext_resource type="PackedScene" uid="uid://c1flw4vn08pco" path="res://HUD/xp_bar.tscn" id="5_ic0uy"]
+[ext_resource type="PackedScene" uid="uid://dqjfr5lrriuk8" path="res://input/input_hint.tscn" id="6_k3n1d"]
+[ext_resource type="Texture2D" uid="uid://h2bye8nasxw3" path="res://asset/NinjaAdventure/Items/Object/Book.png" id="7_2o6r5"]
+
+[node name="World" type="Node2D" unique_id=1616608128]
+y_sort_enabled = true
+script = ExtResource("1_pkg7o")
+
+[node name="Chunks" type="Node2D" parent="." unique_id=2119438600]
+y_sort_enabled = true
+
+[node name="Player" parent="." unique_id=1903297482 instance=ExtResource("2_gbfbk")]
+position = Vector2(56, 75)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1607166585]
+
+[node name="HeartBar" parent="HUD" unique_id=851690184 instance=ExtResource("3_ioo17")]
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 7.0
+offset_bottom = 5.0
+
+[node name="CoinCounter" parent="HUD" unique_id=1690494180 instance=ExtResource("4_wse8f")]
+offset_left = 318.0
+offset_top = 4.0
+offset_right = 380.0
+offset_bottom = 30.0
+
+[node name="XPBar" parent="HUD" unique_id=1083167634 instance=ExtResource("5_ic0uy")]
+offset_left = 230.0
+offset_top = 10.0
+offset_right = 290.0
+offset_bottom = 28.0
+
+[node name="SkillTreeHint" parent="HUD" unique_id=165975171 instance=ExtResource("6_k3n1d")]
+offset_left = 343.0
+offset_top = 34.0
+offset_right = 379.0
+offset_bottom = 50.0
+action = "skill"
+icon = ExtResource("7_2o6r5")
