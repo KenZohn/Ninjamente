@@ -1,111 +1,285 @@
 [gd_scene format=3 uid="uid://ceyv5ceqqcoea"]
 
 [ext_resource type="Script" uid="uid://cwa78afojlkw7" path="res://world/map_editor.gd" id="1_8510c"]
-[ext_resource type="PackedScene" uid="uid://b40qyd0nhidf5" path="res://world/chunks/chunk_-1_-1.tscn" id="2_akkac"]
+[ext_resource type="PackedScene" uid="uid://1indmg084bcj" path="res://world/chunks/chunk_-1_-1.tscn" id="2_ck6f0"]
+[ext_resource type="PackedScene" uid="uid://c1cic4l7ut43n" path="res://world/chunks/chunk_-1_-2.tscn" id="3_bkmy6"]
 [ext_resource type="PackedScene" uid="uid://bswg4tn25cvlj" path="res://world/chunks/chunk_-1_0.tscn" id="3_inl7o"]
 [ext_resource type="PackedScene" uid="uid://da0ujpelbsbyi" path="res://world/chunks/chunk_-1_1.tscn" id="4_y730g"]
 [ext_resource type="PackedScene" uid="uid://bvi36bxyyhlly" path="res://world/chunks/chunk_0_-1.tscn" id="5_ck6f0"]
 [ext_resource type="PackedScene" uid="uid://7pyyvalrphwa" path="res://world/chunks/chunk_0_0.tscn" id="6_rfix5"]
+[ext_resource type="PackedScene" uid="uid://b0w37ald8goex" path="res://world/chunks/chunk_-1_2.tscn" id="6_wudtp"]
 [ext_resource type="PackedScene" uid="uid://clww04gy7g6s" path="res://world/chunks/chunk_0_1.tscn" id="7_cchqr"]
-[ext_resource type="PackedScene" uid="uid://c5h8kvmbxds5e" path="res://world/chunks/chunk_1_-1.tscn" id="8_uiroi"]
-[ext_resource type="PackedScene" uid="uid://br7ywxj8hj0lj" path="res://world/chunks/chunk_1_0.tscn" id="9_w0mwb"]
-[ext_resource type="PackedScene" uid="uid://77w1ram3b2wh" path="res://world/chunks/chunk_1_1.tscn" id="10_2v33e"]
+[ext_resource type="PackedScene" uid="uid://de4ncurs454hp" path="res://world/chunks/chunk_0_-2.tscn" id="8_h2yjd"]
+[ext_resource type="PackedScene" uid="uid://bucemhyws3606" path="res://world/chunks/chunk_1_-1.tscn" id="8_uiroi"]
+[ext_resource type="PackedScene" uid="uid://fslk5jjlbyc8" path="res://world/chunks/chunk_1_0.tscn" id="9_w0mwb"]
+[ext_resource type="PackedScene" uid="uid://dhhdpt8uuhkvl" path="res://world/chunks/chunk_1_1.tscn" id="10_2v33e"]
+[ext_resource type="PackedScene" uid="uid://shtn8fb7iaro" path="res://world/chunks/chunk_0_2.tscn" id="11_r3it7"]
+[ext_resource type="PackedScene" uid="uid://c3x7gwfmyhgbo" path="res://world/chunks/chunk_2_0.tscn" id="11_y730g"]
+[ext_resource type="PackedScene" uid="uid://buk0215qaqdhu" path="res://world/chunks/chunk_2_-1.tscn" id="12_cchqr"]
+[ext_resource type="PackedScene" uid="uid://d0ubbqkdf20nb" path="res://world/chunks/chunk_2_1.tscn" id="12_ck6f0"]
+[ext_resource type="PackedScene" uid="uid://cc7xmkka25sg3" path="res://world/chunks/chunk_1_-2.tscn" id="13_px4oi"]
+[ext_resource type="PackedScene" uid="uid://cfo88jpvntwpw" path="res://world/chunks/chunk_1_2.tscn" id="16_5hpm0"]
+[ext_resource type="PackedScene" uid="uid://rjg7uok2l17h" path="res://world/chunks/chunk_2_-2.tscn" id="18_eykje"]
+[ext_resource type="PackedScene" uid="uid://bfkec5f2d67tr" path="res://world/chunks/chunk_2_2.tscn" id="21_jx26n"]
+[ext_resource type="PackedScene" uid="uid://tgslolb42lsk" path="res://world/chunks/chunk_3_-1.tscn" id="22_u4j6l"]
+[ext_resource type="PackedScene" uid="uid://cg05u2g8mhwph" path="res://world/chunks/chunk_3_-2.tscn" id="23_6tqoc"]
+[ext_resource type="PackedScene" uid="uid://bgs7l2v3k5c7t" path="res://world/chunks/chunk_3_0.tscn" id="24_0dj1r"]
+[ext_resource type="PackedScene" uid="uid://rj8xkjsj76ov" path="res://world/chunks/chunk_3_1.tscn" id="25_b60dt"]
+[ext_resource type="PackedScene" uid="uid://cjg5mi2op7ey5" path="res://world/chunks/chunk_3_2.tscn" id="26_nboqw"]
 
 [node name="MapEditor" type="Node2D" unique_id=942595672]
 script = ExtResource("1_8510c")
 
 [node name="Chunks" type="Node2D" parent="." unique_id=2051046006]
 
-[node name="Chunk" parent="Chunks" unique_id=175487880 instance=ExtResource("2_akkac")]
+[node name="Chunk" parent="Chunks" unique_id=175487880 instance=ExtResource("2_ck6f0")]
 position = Vector2(-384, -224)
 
-[node name="@Node2D@34015" parent="Chunks" unique_id=1946986470 instance=ExtResource("3_inl7o")]
+[node name="@Node2D@19188" parent="Chunks" unique_id=1603251403 instance=ExtResource("3_bkmy6")]
+position = Vector2(-384, -448)
+
+[node name="@Node2D@19190" parent="Chunks" unique_id=1878100577 instance=ExtResource("3_inl7o")]
 position = Vector2(-384, 0)
 
-[node name="@Node2D@34017" parent="Chunks" unique_id=817022155 instance=ExtResource("4_y730g")]
+[node name="@Node2D@19192" parent="Chunks" unique_id=1597949544 instance=ExtResource("4_y730g")]
 position = Vector2(-384, 224)
 
-[node name="@Node2D@34019" parent="Chunks" unique_id=331534109 instance=ExtResource("5_ck6f0")]
+[node name="@Node2D@19194" parent="Chunks" unique_id=601328235 instance=ExtResource("6_wudtp")]
+position = Vector2(-384, 448)
+
+[node name="@Node2D@19196" parent="Chunks" unique_id=454753397 instance=ExtResource("5_ck6f0")]
 position = Vector2(0, -224)
 
-[node name="@Node2D@34021" parent="Chunks" unique_id=460039115 instance=ExtResource("6_rfix5")]
-y_sort_enabled = true
+[node name="@Node2D@19198" parent="Chunks" unique_id=1688692213 instance=ExtResource("8_h2yjd")]
+position = Vector2(0, -448)
 
-[node name="@Node2D@34023" parent="Chunks" unique_id=332175951 instance=ExtResource("7_cchqr")]
+[node name="@Node2D@19200" parent="Chunks" unique_id=163149874 instance=ExtResource("6_rfix5")]
+
+[node name="@Node2D@19202" parent="Chunks" unique_id=1377070445 instance=ExtResource("7_cchqr")]
 position = Vector2(0, 224)
 
-[node name="@Node2D@34025" parent="Chunks" unique_id=1232698150 instance=ExtResource("8_uiroi")]
+[node name="@Node2D@19204" parent="Chunks" unique_id=150964707 instance=ExtResource("11_r3it7")]
+position = Vector2(0, 448)
+
+[node name="@Node2D@19206" parent="Chunks" unique_id=1472761616 instance=ExtResource("8_uiroi")]
 position = Vector2(384, -224)
 
-[node name="@Node2D@34027" parent="Chunks" unique_id=1422453418 instance=ExtResource("9_w0mwb")]
+[node name="@Node2D@19208" parent="Chunks" unique_id=1531020786 instance=ExtResource("13_px4oi")]
+position = Vector2(384, -448)
+
+[node name="@Node2D@19210" parent="Chunks" unique_id=133634018 instance=ExtResource("9_w0mwb")]
 position = Vector2(384, 0)
 
-[node name="@Node2D@34029" parent="Chunks" unique_id=1156148066 instance=ExtResource("10_2v33e")]
+[node name="@Node2D@19212" parent="Chunks" unique_id=42527656 instance=ExtResource("10_2v33e")]
 position = Vector2(384, 224)
 
+[node name="@Node2D@19214" parent="Chunks" unique_id=89135387 instance=ExtResource("16_5hpm0")]
+position = Vector2(384, 448)
+
+[node name="@Node2D@19216" parent="Chunks" unique_id=685644744 instance=ExtResource("12_cchqr")]
+position = Vector2(768, -224)
+
+[node name="@Node2D@19218" parent="Chunks" unique_id=773927197 instance=ExtResource("18_eykje")]
+position = Vector2(768, -448)
+
+[node name="@Node2D@19220" parent="Chunks" unique_id=1310710963 instance=ExtResource("11_y730g")]
+position = Vector2(768, 0)
+
+[node name="@Node2D@19222" parent="Chunks" unique_id=1314446141 instance=ExtResource("12_ck6f0")]
+position = Vector2(768, 224)
+
+[node name="@Node2D@19224" parent="Chunks" unique_id=880668212 instance=ExtResource("21_jx26n")]
+position = Vector2(768, 448)
+
+[node name="@Node2D@19226" parent="Chunks" unique_id=1230390161 instance=ExtResource("22_u4j6l")]
+position = Vector2(1152, -224)
+
+[node name="@Node2D@19228" parent="Chunks" unique_id=1221456740 instance=ExtResource("23_6tqoc")]
+position = Vector2(1152, -448)
+
+[node name="@Node2D@19230" parent="Chunks" unique_id=1745630585 instance=ExtResource("24_0dj1r")]
+position = Vector2(1152, 0)
+
+[node name="@Node2D@19232" parent="Chunks" unique_id=999639432 instance=ExtResource("25_b60dt")]
+position = Vector2(1152, 224)
+
+[node name="@Node2D@19234" parent="Chunks" unique_id=1080374332 instance=ExtResource("26_nboqw")]
+position = Vector2(1152, 448)
+
 [node name="Labels" type="Node2D" parent="." unique_id=170619844]
-visible = false
 z_index = 1
 
-[node name="@Label@34014" type="Label" parent="Labels" unique_id=1215013795]
+[node name="@Label@19187" type="Label" parent="Labels" unique_id=824775425]
 offset_left = -192.0
 offset_top = -112.0
 offset_right = -192.0
 offset_bottom = -112.0
 text = "(-1, -1)"
 
-[node name="@Label@34016" type="Label" parent="Labels" unique_id=1561617911]
+[node name="@Label@19189" type="Label" parent="Labels" unique_id=1886239435]
+offset_left = -192.0
+offset_top = -336.0
+offset_right = -192.0
+offset_bottom = -336.0
+text = "(-1, -2)"
+
+[node name="@Label@19191" type="Label" parent="Labels" unique_id=108745626]
 offset_left = -192.0
 offset_top = 112.0
 offset_right = -192.0
 offset_bottom = 112.0
 text = "(-1, 0)"
 
-[node name="@Label@34018" type="Label" parent="Labels" unique_id=614145041]
+[node name="@Label@19193" type="Label" parent="Labels" unique_id=1346114306]
 offset_left = -192.0
 offset_top = 336.0
 offset_right = -192.0
 offset_bottom = 336.0
 text = "(-1, 1)"
 
-[node name="@Label@34020" type="Label" parent="Labels" unique_id=1667346235]
+[node name="@Label@19195" type="Label" parent="Labels" unique_id=592290731]
+offset_left = -192.0
+offset_top = 560.0
+offset_right = -192.0
+offset_bottom = 560.0
+text = "(-1, 2)"
+
+[node name="@Label@19197" type="Label" parent="Labels" unique_id=1638097932]
 offset_left = 192.0
 offset_top = -112.0
 offset_right = 192.0
 offset_bottom = -112.0
 text = "(0, -1)"
 
-[node name="@Label@34022" type="Label" parent="Labels" unique_id=1701042132]
+[node name="@Label@19199" type="Label" parent="Labels" unique_id=1155680170]
+offset_left = 192.0
+offset_top = -336.0
+offset_right = 192.0
+offset_bottom = -336.0
+text = "(0, -2)"
+
+[node name="@Label@19201" type="Label" parent="Labels" unique_id=228781007]
 offset_left = 192.0
 offset_top = 112.0
 offset_right = 192.0
 offset_bottom = 112.0
 text = "(0, 0)"
 
-[node name="@Label@34024" type="Label" parent="Labels" unique_id=846967837]
+[node name="@Label@19203" type="Label" parent="Labels" unique_id=17774453]
 offset_left = 192.0
 offset_top = 336.0
 offset_right = 192.0
 offset_bottom = 336.0
 text = "(0, 1)"
 
-[node name="@Label@34026" type="Label" parent="Labels" unique_id=1836641734]
+[node name="@Label@19205" type="Label" parent="Labels" unique_id=1559837599]
+offset_left = 192.0
+offset_top = 560.0
+offset_right = 192.0
+offset_bottom = 560.0
+text = "(0, 2)"
+
+[node name="@Label@19207" type="Label" parent="Labels" unique_id=940901821]
 offset_left = 576.0
 offset_top = -112.0
 offset_right = 576.0
 offset_bottom = -112.0
 text = "(1, -1)"
 
-[node name="@Label@34028" type="Label" parent="Labels" unique_id=608213341]
+[node name="@Label@19209" type="Label" parent="Labels" unique_id=1327738676]
+offset_left = 576.0
+offset_top = -336.0
+offset_right = 576.0
+offset_bottom = -336.0
+text = "(1, -2)"
+
+[node name="@Label@19211" type="Label" parent="Labels" unique_id=537354049]
 offset_left = 576.0
 offset_top = 112.0
 offset_right = 576.0
 offset_bottom = 112.0
 text = "(1, 0)"
 
-[node name="@Label@34030" type="Label" parent="Labels" unique_id=555190677]
+[node name="@Label@19213" type="Label" parent="Labels" unique_id=222969920]
 offset_left = 576.0
 offset_top = 336.0
 offset_right = 576.0
 offset_bottom = 336.0
 text = "(1, 1)"
+
+[node name="@Label@19215" type="Label" parent="Labels" unique_id=84836300]
+offset_left = 576.0
+offset_top = 560.0
+offset_right = 576.0
+offset_bottom = 560.0
+text = "(1, 2)"
+
+[node name="@Label@19217" type="Label" parent="Labels" unique_id=1605258237]
+offset_left = 960.0
+offset_top = -112.0
+offset_right = 960.0
+offset_bottom = -112.0
+text = "(2, -1)"
+
+[node name="@Label@19219" type="Label" parent="Labels" unique_id=1646013705]
+offset_left = 960.0
+offset_top = -336.0
+offset_right = 960.0
+offset_bottom = -336.0
+text = "(2, -2)"
+
+[node name="@Label@19221" type="Label" parent="Labels" unique_id=540702822]
+offset_left = 960.0
+offset_top = 112.0
+offset_right = 960.0
+offset_bottom = 112.0
+text = "(2, 0)"
+
+[node name="@Label@19223" type="Label" parent="Labels" unique_id=1349541724]
+offset_left = 960.0
+offset_top = 336.0
+offset_right = 960.0
+offset_bottom = 336.0
+text = "(2, 1)"
+
+[node name="@Label@19225" type="Label" parent="Labels" unique_id=1437059500]
+offset_left = 960.0
+offset_top = 560.0
+offset_right = 960.0
+offset_bottom = 560.0
+text = "(2, 2)"
+
+[node name="@Label@19227" type="Label" parent="Labels" unique_id=433233573]
+offset_left = 1344.0
+offset_top = -112.0
+offset_right = 1344.0
+offset_bottom = -112.0
+text = "(3, -1)"
+
+[node name="@Label@19229" type="Label" parent="Labels" unique_id=1199429196]
+offset_left = 1344.0
+offset_top = -336.0
+offset_right = 1344.0
+offset_bottom = -336.0
+text = "(3, -2)"
+
+[node name="@Label@19231" type="Label" parent="Labels" unique_id=1723260711]
+offset_left = 1344.0
+offset_top = 112.0
+offset_right = 1344.0
+offset_bottom = 112.0
+text = "(3, 0)"
+
+[node name="@Label@19233" type="Label" parent="Labels" unique_id=1337811170]
+offset_left = 1344.0
+offset_top = 336.0
+offset_right = 1344.0
+offset_bottom = 336.0
+text = "(3, 1)"
+
+[node name="@Label@19235" type="Label" parent="Labels" unique_id=1988078449]
+offset_left = 1344.0
+offset_top = 560.0
+offset_right = 1344.0
+offset_bottom = 560.0
+text = "(3, 2)"
